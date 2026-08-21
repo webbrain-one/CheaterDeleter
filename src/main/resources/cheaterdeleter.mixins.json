@@ -15,7 +15,6 @@
     "WorldChunkMixin",
     "ServerPlayNetworkHandlerAccessor",
     "WritableBookItemMixin",
-    "PlayerInteractEntityC2SPacketMixin",
     "ServerPlayNetworkHandlerMixin"
   ],
   "client": [
